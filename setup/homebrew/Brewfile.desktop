@@ -37,7 +37,7 @@ cask "flux-markdown" # Markdown editor with live preview and support for Mermaid
 cask "readdle-spark" # Email client https://sparkmailapp.com/
 cask "emclient"  # Email client for Windows and macOS https://www.emclient.com/
 cask "mailspring"  # Email client https://getmailspring.com/
-cask "superhuman"  # paid Email client https://superhuman.com/
+# cask "superhuman"  # paid Email client https://superhuman.com/ # I no longer use this 10-27-2026
 cask "mimestream"  # Native app email client for Gmail
 
 # Utilities

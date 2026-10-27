@@ -256,7 +256,6 @@ brew install jenkins            # CI Server
 brew install sonar              # Static Code Analysis Tool
  
 brew install docker-machine     # installs Docker, then configures the Docker client to talk to them
-brew install docker-compose     # tool for defining and running multi-container applications with Docker
 brew install docker-swarm       # Turn a pool of Docker hosts into a single, virtual host
 brew install docker-completion  # Shell completion for Docker
 brew install vagrant-completion # Shell completion for Vagrant

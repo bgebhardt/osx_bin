@@ -250,7 +250,7 @@ brew install mimestream # new preferred Gmail desktop client
 # mailmate
 brew install --cask mailspring # Email client for Windows, macOS and Linux https://getmailspring.com/; has a free version. My current email client.
 brew install --cask emclient # Email client for Windows and macOS https://www.emclient.com/; has a free version but I haven't tried it yet.
-brew install --cask superhuman # paid Email client https://superhuman.com/
+#brew install --cask superhuman # paid Email client https://superhuman.com/ # I no longer use this 10-27-2026 
 
 ## Utilities
 # brew install amazon-drive -- no longer available
@@ -262,7 +262,7 @@ brew install bartender # paid Menu bar icon organiser https://www.macbartender.c
 #brew install --cask jordanbaird-ice@beta # install this version for Tahoe compatiblity
 
 # switching to this fork of ice that is being maintained and has a newer version that is compatible with the latest macOS versions. See [stonerl/Thaw: Menu bar manager for macOS 26](https://github.com/stonerl/Thaw)
-brew install --cask thaw # Menu bar manager that hides icons when they are not active [stonerl/Thaw: Menu bar manager for macOS 26](https://github.com/stonerl/Thaw)
+#brew install --cask thaw # Menu bar manager that hides icons when they are not active [stonerl/Thaw: Menu bar manager for macOS 26](https://github.com/stonerl/Thaw) # back to Bartender as of 10-27-2026 
 
 brew install boom
 #brew install brightness

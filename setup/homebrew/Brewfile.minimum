@@ -62,8 +62,8 @@ cask "carbon-copy-cloner" # Hard disk backup and cloning utility
 cask "vorssaint" # Menu bar toolkit with keep-awake, system monitor and volume mixer https://github.com/vorssaint/vorssaint-utils
 
 # Login items
-#cask "bartender"
-cask "thaw@beta"  # Menu bar manager
+cask "bartender"
+#cask "thaw@beta"  # Menu bar manager # switched back to bartender as of 10-27-2026 
 cask "raycast"  # spotlight replacement, deciding between it an alfred
 cask "rectangle"
 cask "rectangle-pro"  # Window snapping tool

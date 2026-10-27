@@ -293,7 +293,6 @@ brew "sonar"  # Static Code Analysis Tool
 brew "docker-machine"  # installs Docker, then configures the Docker client to talk to them
 brew "docker-compose"  # tool for defining and running multi-container applications with Docker
 brew "docker-swarm"  # Turn a pool of Docker hosts into a single, virtual host
-brew "docker-completion"  # Shell completion for Docker
 brew "mas"  # Install App Store command line tools https://github.com/mas-cli/mas
 brew "reattach-to-user-namespace"  # work around for tmux-related pastboard problems (helps mas) https://github.com/ChrisJohnsen/tmux-MacOSX-pasteboard
 
