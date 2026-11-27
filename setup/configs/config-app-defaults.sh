@@ -87,4 +87,28 @@ duti -s com.Eltima.ElmediaPlayer mp4 all
 echo "Setting default mkv viewer to Elmedia Player"
 duti -s com.Eltima.ElmediaPlayer mkv all
 
+# Set default archive/compressed file handler to MacPacker
+# Uses UTIs (not extensions) because duti fails with error -50 on extensions that map to dynamic UTIs
+# Deliberately skips dmg, pkg, iso, exe, msi, deb, etc. since the system handlers (DiskImageMounter, Installer) suit those better
+# and cbz/cbr, which belong in a comic reader
+echo "Setting default archive handler to MacPacker"
+macpacker_utis=(
+    public.zip-archive com.pkware.zip-archive com.winzip.zipx-archive
+    org.7-zip.7-zip-archive com.rarlab.rar-archive
+    public.tar-archive org.gnu.gnu-tar-archive
+    org.gnu.gnu-zip-archive org.gnu.gnu-zip-tar-archive
+    public.bzip2-archive org.bzip.bzip2-archive public.tar-bzip2-archive org.bzip.bzip2-tar-archive
+    public.xz-archive org.tukaani.xz-archive public.tar-xz-archive org.tukaani.tar-xz-archive
+    org.tukaani.lzma-archive org.tukaani.tar-lzma-archive
+    com.facebook.zst-archive com.facebook.tar-zst-archive
+    public.lz4-archive public.lz4-tar-archive
+    public.z-archive public.cpio-archive
+    org.7-zip.lha-archive com.microsoft.cab-archive
+    com.allume.stuffit-archive com.stuffit.archive.sit com.stuffit.archive.sitx
+    cx.c3.lzx-archive
+)
+for uti in "${macpacker_utis[@]}"; do
+    duti -s com.sarensx.MacPacker "$uti" all
+done
+
 echo "Default applications have been set."
