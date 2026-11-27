@@ -103,7 +103,9 @@ cask "qlstephen"  # Preview plain text files without a file extension. Example: 
 cask "quicklook-json"  # Preview JSON files
 cask "qlprettypatch"  # Preview .patch files
 cask "quicklook-csv"  # Preview CSV files
-cask "betterzipql"  # Preview archives
+#cask "betterzipql"  # Preview archives
+#cask "betterzip"  # Utility to create and modify archives # replaced with macpacker
+cask "macpacker"  # [MacPacker — Preview & Extract Any Archive on macOS](https://macpacker.app/en)
 cask "webpquicklook"  # Preview WebP images
 cask "gitup"  # Visualization Tool for Git
 cask "kaleidoscope"  # File and Folder comparison tool

@@ -110,7 +110,8 @@ cask "batteries"  # Track all your devices' batteries
 cask "beamer"  # Desktop casting/streaming app for Apple TV and Chromecast
 cask "beeper"  # Universal chat app powered by Matrix
 cask "bettertouchtool"  # Tool to customise input devices and automate computer systems
-cask "betterzip"  # Utility to create and modify archives
+#cask "betterzip"  # Utility to create and modify archives # replaced with macpacker
+cask "macpacker"  # [MacPacker — Preview & Extract Any Archive on macOS](https://macpacker.app/en)
 #cask "blocs"  # Visual web design software
 cask "boltai"  # AI chat client
 #cask "boom"  # Transforms audio input
