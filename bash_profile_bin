@@ -37,7 +37,7 @@ iecho "sourcing profile_bryan" && source ~/bin/profile_bryan # sources other bas
 #source ~/bin/bashstrap/.bash_profile
 
 # load aliases
-source ~/bin/.alias_bash.sh
+source ~/bin/alias_bash.sh
 
 # load 1Password CLI plugins
 # TODO: fix 1Password CLI to work
