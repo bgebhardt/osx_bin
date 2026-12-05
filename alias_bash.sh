@@ -236,3 +236,10 @@ eval "$(hub alias -s)"
 # [VisualDiffer - Unix Shell Scripting Support](https://wiki.visualdiffer.com/unixshell.html)
 alias visdiff='/Applications/VisualDiffer.app/Contents/Helpers/visdiff'
 
+# brew aliases for upgrade selection with fzf
+
+# Pick outdated formulae to upgrade (Tab to mark, Enter to confirm)
+alias brewup='brew outdated --formula -q | fzf -m --prompt="formulae> " | xargs brew upgrade'
+
+# Pick outdated casks to upgrade, including auto-updating ones
+alias brewupc='brew outdated --cask --greedy -q | fzf -m --prompt="casks> " | xargs brew upgrade --cask'
