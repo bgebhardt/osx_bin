@@ -41,3 +41,7 @@ cask "copilot-cli"  # Brings the power of Copilot coding agent directly to your 
 cask "context"  # MCP client and inspector
 cask "chatgpt"  # OpenAI's official ChatGPT desktop app # Note as of 05-30-2026 the brew install of chatgpt has been failing.
 cask "codexbar"  # Menu bar usage monitor for Codex and Claude
+
+# AI agent manager
+cask "t3-code" # Minimal GUI for AI code agents https://t3.codes/
+cask "t3-code-cli" # Server and command-line interface for T3 Code https://t3.codes/
