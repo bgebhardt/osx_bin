@@ -271,6 +271,10 @@ cask "zoom"  # Video communication and virtual meeting platform
 cask "zotero"  # Collect, organise, cite, and share research sources
 cask "musicbrainz-picard"  # Music tagger and database; can fingerprint audio files to identify them and retrieve metadata
 
+# AI agent manager
+cask "t3-code" # Minimal GUI for AI code agents https://t3.codes/
+cask "t3-code-cli" # Server and command-line interface for T3 Code https://t3.codes/
+
 # Mac App Store apps
 mas "Home Assistant", id: 1099568401
 mas "1Password for Safari", id: 1569813296

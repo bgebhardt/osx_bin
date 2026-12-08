@@ -251,6 +251,12 @@ brew "sqlite"             # SQLite database engine
 brew "tcl-tk"             # Tcl/Tk scripting + GUI toolkit
 brew "z3"                 # Z3 theorem prover
 
+# AI Tools
+
+# AI agent manager
+cask "t3-code" # Minimal GUI for AI code agents https://t3.codes/
+cask "t3-code-cli" # Server and command-line interface for T3 Code https://t3.codes/
+
 # (not in source scripts — discovered via brew bundle dump)
 brew "ack"  # Search tool like grep, but optimized for programmers
 brew "bfg"  # Remove large files or passwords from Git history like git-filter-branch
