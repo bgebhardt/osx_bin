@@ -469,6 +469,7 @@ vscode "zignd.html-css-class-completion"
 
 brew "ghostscript" # PostScript/PDF interpreter; required by camelot's `lattice` flavor (pypdf-table-extraction)
 brew "tesseract" # OCR engine; PyMuPDF/PDF tools use it for scanned-PDF text extraction. (Linux equivalent: apt install tesseract-ocr)
+brew "terrahour"  # World clock for the terminal with a day and night map and a 24-hour timeline https://acoci86.github.io/terrahour/
 uv "pypdf-table-extraction" # Command-line tool to extract tables from PDF files using a combination of heuristics and machine learning techniques. https://pypi.org/project/pypdf-table-extraction/
 # The following are Python libraries (no CLI), so `uv tool install` rejects them.
 # They are declared as PEP 723 inline deps in scripts/pdftables-to-excel.py instead:
