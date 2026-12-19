@@ -274,6 +274,7 @@ cask "musicbrainz-picard"  # Music tagger and database; can fingerprint audio fi
 # AI agent manager
 cask "t3-code" # Minimal GUI for AI code agents https://t3.codes/
 cask "t3-code-cli" # Server and command-line interface for T3 Code https://t3.codes/
+cask "smoothcsv"  # CSV editor https://smoothcsv.com/
 
 # Mac App Store apps
 mas "Home Assistant", id: 1099568401
