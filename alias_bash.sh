@@ -243,3 +243,6 @@ alias brewup='brew outdated --formula -q | fzf -m --prompt="formulae> " | xargs 
 
 # Pick outdated casks to upgrade, including auto-updating ones
 alias brewupc='brew outdated --cask --greedy -q | fzf -m --prompt="casks> " | xargs brew upgrade --cask'
+
+# Add a brew formula/cask to chosen Brewfiles (comment + URL), optional commit/push, then install
+alias brewadd='~/bin/setup/homebrew/brewadd.sh'
