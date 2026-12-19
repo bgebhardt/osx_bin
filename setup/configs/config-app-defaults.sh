@@ -61,6 +61,10 @@ duti -s com.coteditor.CotEditor public.plain-text
 #duti -s com.microsoft.VSCode public.unix-executable
 duti -s com.microsoft.VSCode public.shell-script
 
+# Set default Markdown viewer/editor to MarkEdit
+echo "Setting default Markdown viewer/editor to MarkEdit"
+duti -s app.cyan.markedit md all
+
 # Set default PDF viewer to Skim
 echo "Setting default PDF viewer to Skim"
 duti -s net.sourceforge.skim-app.skim pdf all
