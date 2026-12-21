@@ -15,8 +15,8 @@
 
 set -euo pipefail
 
-CORE="org.pqrs.service.daemon.Karabiner-Core-Service"
-VHID="org.pqrs.service.daemon.Karabiner-VirtualHIDDevice-Daemon"
+CORE="org.pqrs.service.daemon.Karabiner-Core-Service-v3"
+VHID="org.pqrs.service.daemon.Karabiner-VirtualHIDDevice-Daemon-v3"
 
 # Re-exec with sudo if not already root, preserving any passed args.
 if [ "$(id -u)" -ne 0 ]; then
