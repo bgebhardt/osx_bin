@@ -45,3 +45,4 @@ cask "codexbar"  # Menu bar usage monitor for Codex and Claude
 # AI agent manager
 cask "t3-code" # Minimal GUI for AI code agents https://t3.codes/
 cask "t3-code-cli" # Server and command-line interface for T3 Code https://t3.codes/
+cask "claude-duet"  # Anthropic's AI agent desktop app https://claude.com/product/claude-duet
