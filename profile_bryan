@@ -194,7 +194,8 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 export SVN_EDITOR="code -w"
 
 # my preferred editor
-export EDITOR="code -w"  # I switched to visual code!
+export EDITOR="cot -w"  # I switched to CotEditor.com
+# export EDITOR="code -w"  # I switched to visual code!
 #export EDITOR="mate -w"
 
 
