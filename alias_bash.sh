@@ -58,10 +58,10 @@ alias pico=nano
 
 alias odd1="od --width=8 -t d1"
 
-# Open specified files in Markdown Pro for markdown editing
-# "s ." will open the current directory in Sublime
-alias md='open -a "Markdown Pro"'
-
+# Open specified files in MarkEdit for markdown editing. 
+# It takes one file but there is a folder browser extensino in MarkEdit to look at other files.
+alias md='open -a MarkEdit'
+alias markedit="open -a MarkEdit"
 
 # dirs -l is faster than pwd in C-shell
 #alias pwd="dirs -l"
