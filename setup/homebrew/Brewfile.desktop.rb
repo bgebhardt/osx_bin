@@ -18,6 +18,7 @@ tap "nailuogg/recoll", trusted: true  # for recoll
 tap "steipete/tap", trusted: true  # for codexbar
 tap "xykong/tap", trusted: true  # for flux-markdown
 tap "hnykda/tap", trusted: true # for wifi-heatmapper
+tap "markdownpoint/tap", trusted: true  # for markdownpoint
 
 # Productivity / Office
 cask "busycal"  # Calendar software focusing on flexibility and reliability
@@ -276,6 +277,7 @@ cask "t3-code" # Minimal GUI for AI code agents https://t3.codes/
 cask "t3-code-cli" # Server and command-line interface for T3 Code https://t3.codes/
 cask "smoothcsv"  # CSV editor https://smoothcsv.com/
 cask "claude-duet"  # Anthropic's AI agent desktop app https://claude.com/product/claude-duet
+cask "markdownpoint/tap/markdownpoint"  # Markdown presentation app https://markdownpoint.com/
 
 # Mac App Store apps
 mas "Home Assistant", id: 1099568401
