@@ -103,7 +103,13 @@ fi
 # Look up brew metadata → "kind<TAB>token<TAB>desc<TAB>homepage"; empty on failure.
 lookup() {
   local name="$1" flag="$2" out
-  out="$(brew info --json=v2 ${flag:+--$flag} "$name" 2>/dev/null)" || return 1
+  out="$(brew info --json=v2 ${flag:+--$flag} "$name" 2>/dev/null)" || {
+    # user/repo/name from an untapped repo: tap it, then retry
+    [[ $name == */*/* ]] || return 1
+    [ -n "$dry" ] && return 1
+    brew tap "${name%/*}" >&2 || return 1
+    out="$(brew info --json=v2 ${flag:+--$flag} "$name" 2>/dev/null)" || return 1
+  }
   python3 -c '
 import json, sys
 d = json.load(sys.stdin)
@@ -112,6 +118,9 @@ if d.get("formulae"):
     desc, home = f.get("desc") or "", f.get("homepage") or ""
 elif d.get("casks"):
     c = d["casks"][0]; k, t = "cask", c["token"]
+    # third-party tap casks need the full user/repo/token form
+    if c.get("tap") not in (None, "homebrew/cask") and c.get("full_token"):
+        t = c["full_token"]
     desc, home = c.get("desc") or "", c.get("homepage") or ""
 else:
     sys.exit(1)
@@ -181,9 +190,9 @@ for name in "${names[@]}"; do
   line="$k \"$token\""
   [ -n "$comment" ] && line="$line  # $comment"
 
-  # third-party formula (user/repo/name) → also ensure a tap line
+  # third-party formula/cask (user/repo/name) → also ensure a tap line
   tapline=""
-  if [ "$k" = brew ] && [[ $token == */*/* ]]; then
+  if [[ $token == */*/* ]]; then
     tap="${token%/*}"
     tapline="tap \"$tap\", trusted: true  # for ${token##*/}"
   fi
