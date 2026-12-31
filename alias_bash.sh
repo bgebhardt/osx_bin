@@ -246,3 +246,6 @@ alias brewupc='brew outdated --cask --greedy -q | fzf -m --prompt="casks> " | xa
 
 # Add a brew formula/cask to chosen Brewfiles (comment + URL), optional commit/push, then install
 alias brewadd='~/bin/setup/homebrew/brewadd.sh'
+
+# Remove a brew formula/cask from the Brewfiles (delete or comment out) and uninstall it
+alias brewremove='~/bin/setup/homebrew/brewremove.sh'
