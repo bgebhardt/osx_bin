@@ -260,7 +260,6 @@ brew "hf"  # Hugging Face CLI tool to interact with Hugging Face's services and 
 brew "ollama"  # local LLM - Create, run, and share large language models (LLMs) https://ollama.com/
 
 # Local AI clients
-brew "gollama"  # Go manage your Ollama models https://smcleod.net
 brew "opencode"  # AI coding agent, built for the terminal # https://opencode.ai
 
 # AI image generation

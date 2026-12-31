@@ -30,7 +30,6 @@ brew "hf"  # Hugging Face CLI tool https://huggingface.co/docs/huggingface_hub/q
 brew "ollama"  # local LLM - Create, run, and share large language models (LLMs) https://ollama.com/
 
 # Local AI clients
-brew "gollama"  # Go manage your Ollama models https://smcleod.net
 
 # AI image generation
 #brew "screenpipe"  # Library to build personalized AI from screen/audio context
