@@ -95,7 +95,7 @@ fi
 # edit_file FILE MODE DRY KIND NAME... — prints "  - file: line" for each change.
 # Exit 0 if something matched, 1 if not.
 edit_file() {
-  python3 - "$@" <<'PY'
+  python3 -I - "$@" <<'PY'
 import re, sys
 path, mode, dry, kind = sys.argv[1:5]
 names = sys.argv[5:]
